@@ -75,6 +75,21 @@
     "publishedAt": "2026-11-19T01:03:36.481Z"
   },
   {
+    "id": "2_ABaOnueI4oMiCYhc5U9JD5Sr5v5Jlogg8qhPw-spieN9Egl1Lp7APxUjBZamezlcpLEktfc",
+    "testament": "NT",
+    "book": "1 Pedro",
+    "bookSlug": "1-pedro",
+    "bookOrder": 60,
+    "part": "chapter",
+    "chapter": 2,
+    "narrator": "Cassia Santos",
+    "youtubeId": "1mDe2YvzepQ",
+    "audioUrl": "https://github.com/feijaocosta/bible-reading/releases/download/audio-1-pedro/1-pedro-2-cassia-santos-45c651.mp3",
+    "coverUrl": "https://github.com/feijaocosta/bible-reading/releases/download/audio-1-pedro/1-pedro-2-cassia-santos-45c651.jpg",
+    "durationSec": 242,
+    "publishedAt": "2026-12-03T10:09:25.503Z"
+  },
+  {
     "id": "2_ABaOnueHxcCcXhHgy2aBZ4N6h2m72lLUtjkxEcDifQ_Q4aVP62i4zypW57l1QgPRZjghqno",
     "testament": "NT",
     "book": "2 Pedro",

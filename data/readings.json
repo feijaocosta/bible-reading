@@ -135,6 +135,21 @@
     "publishedAt": "2026-12-02T22:57:20.227Z"
   },
   {
+    "id": "2_ABaOnudl1H_w5nptlt-PZNqG2b5UIgUdHi8sf9VGRJ2FDh3mzaIt7qUE_jhdST7u5WdToIw",
+    "testament": "NT",
+    "book": "1 João",
+    "bookSlug": "1-joao",
+    "bookOrder": 62,
+    "part": "chapter",
+    "chapter": 4,
+    "narrator": "Renata Fortini",
+    "youtubeId": "f-rvyYm-kMg",
+    "audioUrl": "https://github.com/feijaocosta/bible-reading/releases/download/audio-1-joao/1-joao-4-renata-fortini-a1ca29.mp3",
+    "coverUrl": "https://github.com/feijaocosta/bible-reading/releases/download/audio-1-joao/1-joao-4-renata-fortini-a1ca29.jpg",
+    "durationSec": 240,
+    "publishedAt": "2026-12-03T10:07:13.580Z"
+  },
+  {
     "id": "2_ABaOnufXQv_SzZQ4g4xcqNYq30thWKrP-wr-O2__sCQRQj-8tWvv834kb49aLdDUZogyJjY",
     "testament": "NT",
     "book": "3 João",

@@ -30,6 +30,21 @@
     "publishedAt": "2026-12-03T10:13:37.828Z"
   },
   {
+    "id": "2_ABaOnud1qLIqDhqrkWx4O6S3nQSenRIs-4iENGCU5xNamnOgFxsdXcyjzF1dWYv2xHJe1K0",
+    "testament": "NT",
+    "book": "1 Timóteo",
+    "bookSlug": "1-timoteo",
+    "bookOrder": 54,
+    "part": "chapter",
+    "chapter": 4,
+    "narrator": "Ana PaulaCastilho",
+    "youtubeId": "B19LoyLFb_0",
+    "audioUrl": "https://github.com/feijaocosta/bible-reading/releases/download/audio-1-timoteo/1-timoteo-4-ana-paulacastilho-532bf2.mp3",
+    "coverUrl": "https://github.com/feijaocosta/bible-reading/releases/download/audio-1-timoteo/1-timoteo-4-ana-paulacastilho-532bf2.jpg",
+    "durationSec": 128,
+    "publishedAt": "2026-12-03T22:26:59.402Z"
+  },
+  {
     "id": "manual-44308101350",
     "testament": "NT",
     "book": "Tiago",

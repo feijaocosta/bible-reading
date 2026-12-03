@@ -105,6 +105,21 @@
     "publishedAt": "2026-11-19T01:05:14.281Z"
   },
   {
+    "id": "2_ABaOnufm9Nou1L6bU0x8cZUl1xb7yLT_DFoDAAPDR20jjztBVpyFKqGwlKWnXOweNO7H6GY",
+    "testament": "NT",
+    "book": "1 João",
+    "bookSlug": "1-joao",
+    "bookOrder": 62,
+    "part": "chapter",
+    "chapter": 2,
+    "narrator": "Dayna Mello",
+    "youtubeId": "jPhQlYyjpCI",
+    "audioUrl": "https://github.com/feijaocosta/bible-reading/releases/download/audio-1-joao/1-joao-2-dayna-mello-4f72ea.mp3",
+    "coverUrl": "https://github.com/feijaocosta/bible-reading/releases/download/audio-1-joao/1-joao-2-dayna-mello-4f72ea.jpg",
+    "durationSec": 350,
+    "publishedAt": "2026-12-03T10:05:30.621Z"
+  },
+  {
     "id": "2_ABaOnucBWQWEPUtqUaatafo1K0dJRAC3GNXF4ncbS80xJCRk27OPhKM7gKeBOeE_8gpbf40",
     "testament": "NT",
     "book": "1 João",

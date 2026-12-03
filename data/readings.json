@@ -45,6 +45,21 @@
     "publishedAt": "2026-12-03T22:26:59.402Z"
   },
   {
+    "id": "2_ABaOnud2e_lqYnEAuCu9VghGy3IX-EsJXwuPwaPKWFw9tfW8mSOA5G-DJ-Fq_GHKXaEoiEE",
+    "testament": "NT",
+    "book": "2 Timóteo",
+    "bookSlug": "2-timoteo",
+    "bookOrder": 55,
+    "part": "chapter",
+    "chapter": 2,
+    "narrator": "Suzana Velasco",
+    "youtubeId": "PdOUgYzJwAY",
+    "audioUrl": "https://github.com/feijaocosta/bible-reading/releases/download/audio-2-timoteo/2-timoteo-2-suzana-velasco-d0ac42.mp3",
+    "coverUrl": "https://github.com/feijaocosta/bible-reading/releases/download/audio-2-timoteo/2-timoteo-2-suzana-velasco-d0ac42.jpg",
+    "durationSec": 224,
+    "publishedAt": "2026-12-03T22:31:28.039Z"
+  },
+  {
     "id": "manual-44308101350",
     "testament": "NT",
     "book": "Tiago",

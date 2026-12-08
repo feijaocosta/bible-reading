@@ -210,6 +210,21 @@
     "publishedAt": "2026-12-03T10:07:13.580Z"
   },
   {
+    "id": "2_ABaOnuekM-II8UTCK_vxsFEBybHcsucOqJ-v49EEklHUAjiujwJmJaqDQ05Jcl4pZW8SRyI",
+    "testament": "NT",
+    "book": "2 João",
+    "bookSlug": "2-joao",
+    "bookOrder": 63,
+    "part": "chapter",
+    "chapter": 1,
+    "narrator": "Camila Soares",
+    "youtubeId": "lfRUO-cY3cA",
+    "audioUrl": "https://github.com/feijaocosta/bible-reading/releases/download/audio-2-joao/2-joao-1-camila-soares-77d3f6.mp3",
+    "coverUrl": "https://github.com/feijaocosta/bible-reading/releases/download/audio-2-joao/2-joao-1-camila-soares-77d3f6.jpg",
+    "durationSec": 170,
+    "publishedAt": "2026-12-08T09:29:01.212Z"
+  },
+  {
     "id": "2_ABaOnufXQv_SzZQ4g4xcqNYq30thWKrP-wr-O2__sCQRQj-8tWvv834kb49aLdDUZogyJjY",
     "testament": "NT",
     "book": "3 João",

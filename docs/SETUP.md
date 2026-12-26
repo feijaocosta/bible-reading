@@ -303,7 +303,7 @@ The app already sends events to Google Analytics 4. Until an id is configured, *
 | `search` | search typed | term |
 | `app_installed` / `app_update` | app installed / reloaded for a new version | — |
 
-> ⚖️ **Privacy laws (LGPD in Brazil, GDPR in Europe):** Google Analytics uses cookies. Before turning it on, add a privacy notice to the app (and, if preferred, a consent prompt).
+> ⚖️ **Privacy laws (LGPD in Brazil, GDPR in Europe):** with the id configured, the app shows a cookie notice and only loads Google Analytics after "Aceitar" (accept). The **Cookies** link in the footer reopens it. On `*.kingdomapps.net` the answer is shared by all sites; on any other domain it belongs to the app only.
 
 ## 6. Custom domain
 

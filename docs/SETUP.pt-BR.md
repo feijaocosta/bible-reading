@@ -303,7 +303,7 @@ O app já envia eventos para o Google Analytics 4. Enquanto não houver um ID co
 | `search` | busca digitada | termo |
 | `app_installed` / `app_update` | app instalado / atualizado para nova versão | — |
 
-> ⚖️ **LGPD:** o Google Analytics usa cookies. Antes de ativar, vale incluir no app um aviso de privacidade (e, se a igreja preferir, um pedido de consentimento). Peça que preparamos.
+> ⚖️ **LGPD:** com o ID configurado, o app mostra um aviso de cookies e só carrega o Google Analytics depois do "Aceitar". O link **Cookies** do rodapé reabre o aviso. Em `*.kingdomapps.net` a escolha vale para todos os sites; em outro domínio, só para o app.
 
 ## 6. Domínio próprio
 
